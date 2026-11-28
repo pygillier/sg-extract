@@ -1,0 +1,8 @@
+# Données bancaires personnelles
+data/
+out/
+*.pdf
+*.ofx
+
+__pycache__/
+.pytest_cache/
